@@ -1,0 +1,20 @@
+import Core
+import Fare
+import Text
+import Integer
+import Collections
+import List
+
+fn countRide(n: Core::Integer, day: Core::Text) -> Core::Integer =
+  if (Text::equal(day, "train")) { Integer::add(n, 1) }
+  else { n }
+
+let empty = Collections::List::Empty::<Core::Text>()
+let friday = Collections::List::Item("train", empty)
+let thursday = Collections::List::Item("home", friday)
+let days = Collections::List::Item("train", thursday)
+
+let tickets = List::foldLeft(countRide, 0, days)
+fn saving() -> Core::Integer =
+  Integer::subtract(Fare::pence(days), 875)
+entry saving

@@ -1,0 +1,5 @@
+import Core
+import Fare
+
+fn total() -> Core::Integer = Fare::pence(8)
+entry total

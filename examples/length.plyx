@@ -1,0 +1,4 @@
+import Core
+import Text
+fn result() -> Core::Natural = Text::length("A😀")
+entry result

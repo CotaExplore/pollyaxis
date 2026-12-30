@@ -1,0 +1,7 @@
+{
+  "source": "sum.plyx",
+  "relation": "module:M::Sum",
+  "domains": {"x":[0,5], "y":[0,5], "total":[0,10]},
+  "given": {"total":5},
+  "show": ["x","y"]
+}

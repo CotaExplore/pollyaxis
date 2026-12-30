@@ -1,0 +1,7 @@
+import Core
+import Integer
+
+fn margin(arrival: Core::Integer, walk: Core::Integer,
+  departure: Core::Integer) -> Core::Integer =
+  Integer::subtract(departure, Integer::add(arrival, walk))
+entry margin

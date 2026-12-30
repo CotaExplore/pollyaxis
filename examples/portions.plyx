@@ -1,0 +1,16 @@
+import Core
+import Integer
+
+fn share(n: Core::Integer)
+  -> Core::Result::<Integer::Division, Integer::ZeroDivisor> =
+  Integer::divide(12, n)
+
+fn pack(n: Core::Integer)
+  -> Core::Result::<Core::Integer, Integer::ZeroDivisor> =
+  match (share(n)) {
+    case Core::Result::Ok(d) ->
+      Core::Result::Ok::<Core::Integer, Integer::ZeroDivisor>(d.quotient);
+    case Core::Result::Error(e) ->
+      Core::Result::Error::<Core::Integer, Integer::ZeroDivisor>(e);
+  }
+entry pack

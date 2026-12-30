@@ -1,0 +1,9 @@
+import Core
+import Integer
+let available = 32
+let tickets = 19
+let fares = 9
+let spare = 4
+let assigned = Integer::add(tickets, Integer::add(fares, spare))
+fn result() -> Core::Integer = Integer::subtract(available, assigned)
+entry result

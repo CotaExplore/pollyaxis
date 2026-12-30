@@ -1,0 +1,31 @@
+import Core
+import Changes
+
+operation single(before: Changes::Configuration,
+  a: Changes::Contribution,
+  after: Changes::Configuration) -> Changes::CommitOutcome
+  effects(Changes::ChangeEffect) =
+  Changes::commit(Changes::assess(before,
+    Changes::contribute(a),
+    after))
+
+operation pair(before: Changes::Configuration,
+  a: Changes::Contribution,
+  b: Changes::Contribution,
+  after: Changes::Configuration) -> Changes::CommitOutcome
+  effects(Changes::ChangeEffect) =
+  Changes::commit(Changes::assess(before,
+    Changes::compose(Changes::contribute(a), Changes::contribute(b)),
+    after))
+
+operation triple(before: Changes::Configuration,
+  a: Changes::Contribution,
+  b: Changes::Contribution,
+  c: Changes::Contribution,
+  after: Changes::Configuration) -> Changes::CommitOutcome
+  effects(Changes::ChangeEffect) =
+  Changes::commit(Changes::assess(before,
+    Changes::compose(
+      Changes::compose(Changes::contribute(a), Changes::contribute(b)),
+      Changes::contribute(c)),
+    after))

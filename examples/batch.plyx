@@ -1,0 +1,9 @@
+import Core
+import Integer
+
+let totalPence = Integer::multiply(days, farePerDay)
+let days = 6
+let farePerDay = 450
+
+fn total() -> Core::Integer = totalPence
+entry total

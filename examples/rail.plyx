@@ -1,0 +1,7 @@
+import Core
+import Text
+
+fn platform(first: Core::Text, second: Core::Text) -> Core::Text =
+  if (Text::equal(first, second)) { "Platform clash" }
+  else { "Separate platforms" }
+entry platform

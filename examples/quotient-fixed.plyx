@@ -1,0 +1,4 @@
+import Core
+import Integer
+fn result() -> Core::Result::<Integer::Division, Integer::ZeroDivisor> = Integer::divide(12, 5)
+entry result

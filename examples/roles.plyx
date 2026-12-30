@@ -1,0 +1,8 @@
+import Core
+import Text
+
+fn result(author: Core::Text, reviewer: Core::Text)
+  -> Core::Text =
+  if (Text::equal(author, reviewer)) { "Same account" }
+  else { "Distinct accounts" }
+entry result

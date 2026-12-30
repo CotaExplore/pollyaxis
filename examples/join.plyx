@@ -1,0 +1,4 @@
+import Core
+import Text
+fn result() -> Core::Text = Text::concat("Polly","axis")
+entry result

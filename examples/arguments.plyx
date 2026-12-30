@@ -1,0 +1,4 @@
+import Core
+import Integer
+fn double(x: Core::Integer) -> Core::Integer = Integer::add(x, x)
+entry double

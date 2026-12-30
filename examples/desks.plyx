@@ -1,0 +1,17 @@
+import Core
+import Text
+import Integer
+import Collections
+import List
+
+fn countName(n: Core::Integer, name: Core::Text) -> Core::Integer =
+  Integer::add(n, 1)
+
+let empty = Collections::List::Empty::<Core::Text>()
+let tail = Collections::List::Item("Chris", empty)
+let pair = Collections::List::Item("Ben", tail)
+let names = Collections::List::Item("Alex", pair)
+
+fn next() -> Core::Result::<Integer::Division, Integer::ZeroDivisor> =
+  Integer::divide(List::foldLeft(countName, 0, names), 2)
+entry next

@@ -1,0 +1,10 @@
+module Hire {
+  import Core
+  import Integer
+  import Relations
+  relation HireCost(hours: Core::Integer, fee: Core::Integer)
+      semantics Relations::Classical {
+    term cost: Core::Integer =
+      Integer::add(fee, Integer::multiply(2, hours));
+  }
+}

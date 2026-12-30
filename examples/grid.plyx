@@ -1,0 +1,8 @@
+import Core
+import Integer
+
+fn result(west: Core::Integer, east: Core::Integer)
+  -> Core::Integer =
+  Integer::add(
+    Integer::multiply(3, west), east)
+entry result

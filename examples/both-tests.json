@@ -1,0 +1,30 @@
+{
+  "source": "coupled.plyx",
+  "relation": "module:Coupled::Pair",
+  "domains": {
+    "x": [
+      1,
+      4
+    ],
+    "y": [
+      1,
+      4
+    ],
+    "sum": [
+      2,
+      8
+    ],
+    "product": [
+      1,
+      16
+    ]
+  },
+  "given": {
+    "sum": 5,
+    "product": 6
+  },
+  "show": [
+    "x",
+    "y"
+  ]
+}

@@ -1,0 +1,9 @@
+import Core
+import Integer
+let allowance = 48
+let rollover = 24
+let used = 55
+let reserve = 12
+let remaining = Integer::subtract(Integer::add(allowance, rollover), used)
+fn result() -> Core::Integer = Integer::subtract(remaining, reserve)
+entry result

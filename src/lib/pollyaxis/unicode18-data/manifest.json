@@ -1,0 +1,41 @@
+{
+  "version": "18.0.0",
+  "source": "user-supplied UCD 2(1).zip",
+  "files": {
+    "UnicodeData.txt": {
+      "sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950",
+      "bytes": 2243593,
+      "sourceUrl": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    },
+    "DerivedCoreProperties.txt": {
+      "sha256": "09c928886a178fcafd93c29e4bd59073a058e5a100b716d425cb563ab50f68c9",
+      "bytes": 1159889,
+      "sourceUrl": "https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt"
+    },
+    "DerivedNormalizationProps.txt": {
+      "sha256": "98ac7f67d985fe781e317f6182e885e94cabb0c314769e6dd73e48b226931ccd",
+      "bytes": 1396877,
+      "sourceUrl": "https://www.unicode.org/Public/18.0.0/ucd/DerivedNormalizationProps.txt"
+    },
+    "NormalizationTest.txt": {
+      "sha256": "25a50d816764b04abfb4a646d3eb2b2a803284c3873d9a06757b94fe4513dde3",
+      "bytes": 2863708,
+      "sourceUrl": "https://www.unicode.org/Public/18.0.0/ucd/NormalizationTest.txt"
+    },
+    "ReadMe.txt": {
+      "sha256": "b0ea442f29dee90584aacd3665a6e1ce87ffc917a4d31f34e1916d2d6f7f9205",
+      "bytes": 729,
+      "sourceUrl": "https://www.unicode.org/Public/18.0.0/ucd/ReadMe.txt"
+    }
+  },
+  "archiveSha256": "7b3e555514060b92290d154f53655c5eb0fa62b16eb04c03434ff72d1a66a0d8",
+  "releaseSource": "https://www.unicode.org/Public/18.0.0/ucd/",
+  "licenseSource": "https://www.unicode.org/license.txt",
+  "license": {
+    "file": "LICENSE.txt",
+    "sourceUrl": "https://www.unicode.org/license.txt",
+    "sha256": "bfb121a2aaa8fa3d77f3429ae2aaed879cc53cacad6fbe42a2513043b80fcb9a",
+    "bytes": 1991,
+    "representation": "Retained Unicode License V3 text from the official licence page"
+  }
+}

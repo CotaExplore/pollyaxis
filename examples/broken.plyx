@@ -1,0 +1,4 @@
+import Core
+
+fn greeting( -> Core::Text = "Hello, Pollyaxis!"
+entry greeting

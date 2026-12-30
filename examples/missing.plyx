@@ -1,0 +1,4 @@
+import Core
+import Unknown
+fn result() -> Core::Integer = Unknown::value()
+entry result

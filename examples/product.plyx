@@ -1,0 +1,4 @@
+import Core
+import Integer
+fn result() -> Core::Integer = Integer::multiply(6,7)
+entry result

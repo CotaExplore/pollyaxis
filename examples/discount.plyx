@@ -1,0 +1,7 @@
+module Fare {
+  import Core
+  import Integer
+  fn pence(count: Core::Integer) -> Core::Integer =
+    Integer::multiply(count, 425)
+  export { pence }
+}

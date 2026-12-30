@@ -1,0 +1,245 @@
+source ::= { source-item, [ ";" ] }, EOF ;
+
+item ::= value-declaration | function-declaration | axis-declaration
+       | predicate-declaration | check-item ;
+
+value-declaration ::= "let", IDENT, [ ":", descriptor ], "=", expression ;
+
+function-declaration ::= "fn", IDENT, [ generic-parameters ],
+                         "(", [ parameters ], ")", "->", result-descriptor,
+                         [ obligation-clause ], "=", expression ;
+
+axis-declaration ::= "axis", IDENT, "=", expression ;
+
+predicate-declaration ::= "predicate", IDENT, [ generic-parameters ],
+                          "(", [ parameters ], ")",
+                          [ obligation-clause ], "=", expression ;
+
+check-item ::= "check", expression, [ "by", proof-application ] ;
+
+parameters ::= parameter, { ",", parameter }, [ "," ] ;
+
+parameter ::= IDENT, ":", descriptor ;
+
+generic-parameters ::= "[", generic-parameter,
+                       { ",", generic-parameter }, [ "," ], "]" ;
+
+generic-parameter ::= IDENT, [ ":", descriptor ] ;
+
+descriptor ::= named-descriptor | callable-descriptor ;
+
+descriptor-atom ::= reference-name | "(", descriptor, ")" ;
+
+reference-name ::= IDENT, { "::", IDENT } ;
+
+expression ::= local-expression | quantified-expression | operator-chain ;
+
+quantified-expression ::= quantifier, IDENT, "in", operator-chain,
+                          ":", quantified-body ;
+
+quantifier ::= "forall" | "exists" ;
+
+quantified-body ::= quantified-expression | { "not" }, postfix ;
+
+operator-chain ::= { operator }, postfix,
+                   { operator, { operator }, postfix }, { operator } ;
+
+operator ::= SYMBOL | qualified-symbol
+           | "not" | "and" | "or" | "implies" ;
+
+postfix ::= primary, { postfix-suffix } ;
+
+primary ::= reference-name | literal | "(", expression, ")"
+          | record-expression | lambda-expression | if-expression | match-expression ;
+
+postfix-suffix ::= call-suffix | index-suffix | generic-suffix | field-suffix ;
+
+call-suffix ::= "(", [ expression-list ], ")" ;
+
+index-suffix ::= "[", [ expression-list ], "]" ;
+
+expression-list ::= expression, { ",", expression }, [ "," ] ;
+
+generic-suffix ::= "::", "<", generic-argument,
+                   { ",", generic-argument }, [ "," ], ">" ;
+
+generic-argument ::= postfix | callable-descriptor | grouped-callable-descriptor ;
+
+literal ::= NUMBER | TEXT | SCALAR | "true" | "false" ;
+
+source-item ::= module-declaration | entry-declaration | module-item ;
+
+module-declaration ::= "module", reference-name, "{", module-body, "}" ;
+
+module-body ::= { module-item, [ ";" ] } ;
+
+module-item ::= item | import-declaration | export-declaration
+              | record-declaration | variant-declaration | alias-declaration
+              | operation-declaration | external-declaration
+              | recursive-declaration
+              | group-declaration
+              | precedence-declaration
+              | operator-declaration
+              | proof-declaration
+              | external-evidence-declaration
+              | relation-declaration ;
+
+import-declaration ::= "import", reference-name, [ "as", IDENT ]
+                     | "from", reference-name, "import", "{", import-list, "}" ;
+
+import-list ::= import-entry, { ",", import-entry }, [ "," ] ;
+
+import-entry ::= reference-name, [ "as", IDENT ]
+               | "operator", reference-name, [ "as", IDENT ] ;
+
+export-declaration ::= "export", "{", [ export-list ], "}" ;
+
+export-list ::= export-entry, { ",", export-entry }, [ "," ] ;
+
+export-entry ::= reference-name, [ "(", "..", ")" ], [ "as", IDENT ] ;
+
+record-declaration ::= "record", IDENT, [ generic-parameters ],
+                       "{", [ field-list ], "}" ;
+
+field-list ::= field, { ",", field }, [ "," ] ;
+
+field ::= IDENT, ":", descriptor ;
+
+variant-declaration ::= "variant", IDENT, [ generic-parameters ],
+                        "{", [ constructor-list ], "}" ;
+
+constructor-list ::= constructor, { ",", constructor }, [ "," ] ;
+
+constructor ::= IDENT, "(", [ parameters ], ")" ;
+
+alias-declaration ::= "alias", IDENT, [ generic-parameters ], "=", descriptor ;
+
+operation-declaration ::= "operation", IDENT, [ generic-parameters ],
+                         "(", [ parameters ], ")", "->", result-descriptor,
+                         effect-annotation, [ obligation-clause ],
+                         "=", expression ;
+
+effect-annotation ::= "effects", "(", [ effect-list ], ")" ;
+
+effect-list ::= reference-name, { ",", reference-name }, [ "," ] ;
+
+external-declaration ::= "external", "type", IDENT, [ generic-parameters ]
+                      | "external", "fn", IDENT, [ generic-parameters ],
+                        "(", [ parameters ], ")", "->", result-descriptor,
+                        [ obligation-clause ], "=", TEXT
+                      | "external", "operation", IDENT, [ generic-parameters ],
+                        "(", [ parameters ], ")", "->", result-descriptor,
+                        effect-annotation, [ obligation-clause ], "=", TEXT ;
+
+entry-declaration ::= "entry", reference-name ;
+
+local-expression ::= "local", "{", { local-item, [ ";" ] }, "}",
+                     "in", expression ;
+
+local-item ::= value-declaration | function-declaration
+             | predicate-declaration | check-item
+              | recursive-declaration
+              | proof-declaration ;
+
+lambda-expression ::= "lambda", "(", [ parameters ], ")", "->", result-descriptor,
+                      [ obligation-clause ], "{", expression, "}" ;
+
+if-expression ::= "if", "(", expression, ")", "{", expression, "}",
+                  "else", "{", expression, "}" ;
+
+match-expression ::= "match", "(", expression, ")", "{", { match-arm }, "}" ;
+
+match-arm ::= "case", reference-name, "(", [ pattern-bindings ], ")",
+              "->", expression, ";"
+            | "else", "->", expression, ";" ;
+
+pattern-bindings ::= pattern-binding, { ",", pattern-binding }, [ "," ] ;
+
+pattern-binding ::= IDENT ;
+
+record-expression ::= named-descriptor, "{", [ field-initialisers ], "}" ;
+
+field-initialisers ::= field-initialiser, { ",", field-initialiser }, [ "," ] ;
+
+field-initialiser ::= IDENT, "=", expression ;
+
+field-suffix ::= ".", IDENT ;
+
+named-descriptor ::= descriptor-atom, { generic-suffix } ;
+
+callable-descriptor ::= unannotated-callable-descriptor, [ obligation-clause ] ;
+
+descriptor-list ::= descriptor, { ",", descriptor }, [ "," ] ;
+
+obligation-clause ::= "requires", "{", { obligation-entry },
+                      [ "...", ";" ], "}" ;
+
+obligation-entry ::= expression, ";" ;
+
+callable-parameters ::= parameters | descriptor-list ;
+
+result-descriptor ::= named-descriptor | unannotated-callable-descriptor ;
+
+unannotated-callable-descriptor ::=
+                       "fn", "(", [ callable-parameters ], ")", "->", result-descriptor
+                     | "operation", "(", [ callable-parameters ], ")", "->", result-descriptor,
+                       effect-annotation ;
+
+grouped-callable-descriptor ::= "(", callable-descriptor, ")"
+                             | "(", grouped-callable-descriptor, ")" ;
+
+recursive-declaration ::= "recursive", "(", expression, ")", "{",
+                          recursive-item, [ ";" ],
+                          { recursive-item, [ ";" ] }, "}" ;
+
+recursive-item ::= value-declaration | function-declaration
+                 | predicate-declaration | check-item ;
+
+group-declaration ::= "group", IDENT, "associativity", association ;
+
+association ::= IDENT ;
+
+precedence-declaration ::= "precedence", reference-name, "above", reference-name ;
+
+operator-declaration ::= "operator", fixity, TEXT, "as", IDENT,
+                         [ generic-parameters ], "(", [ parameters ], ")", "->",
+                         result-descriptor, "group", reference-name,
+                         [ applicability-clause ], [ obligation-clause ], "=", expression ;
+
+fixity ::= "prefix" | "infix" | "postfix" ;
+
+applicability-clause ::= "applies", "{", { obligation-entry }, "}" ;
+
+qualified-symbol ::= reference-name, "::", "(", SYMBOL, ")" ;
+
+proof-declaration ::= "proof", IDENT, [ generic-parameters ],
+                      "(", [ parameters ], ")", [ proof-assumptions ],
+                      "proves", expression, "{", { evidence-step },
+                      "conclude", reference-name, ";", "}" ;
+
+proof-assumptions ::= "assumes", "{", { proof-assumption }, "}" ;
+
+proof-assumption ::= IDENT, ":", expression, ";" ;
+
+evidence-step ::= "evidence", IDENT, ":", expression,
+                  "by", proof-application, ";" ;
+
+proof-application ::= reference-name, [ generic-suffix ],
+                      "(", [ expression-list ], ")" ;
+
+relation-declaration ::= "relation", IDENT, [ generic-parameters ],
+                        "(", [ parameters ], ")", "semantics", reference-name,
+                        "{", { relation-item }, "}" ;
+
+relation-item ::= term-declaration | condition-declaration | observation-declaration ;
+
+external-evidence-declaration ::= "external", "evidence", IDENT,
+                      [ generic-parameters ], "(", [ parameters ], ")",
+                      [ proof-assumptions ], "proves", expression, "=", TEXT ;
+
+term-declaration ::= "term", IDENT, ":", descriptor, [ "=", expression ], ";" ;
+
+condition-declaration ::= "condition", IDENT, ":", expression, ";" ;
+
+observation-declaration ::= "observation", IDENT, ":", descriptor, ";" ;
+

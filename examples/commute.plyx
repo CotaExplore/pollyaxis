@@ -1,0 +1,11 @@
+import Core
+import Integer
+import Fare
+
+let weekOne = Fare::pence(6)
+let weekTwo = Fare::pence(8)
+let needed = Integer::add(weekOne, weekTwo)
+let budget = 7000
+
+fn remaining() -> Core::Integer = Integer::subtract(budget, needed)
+entry remaining

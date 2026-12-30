@@ -1,0 +1,8 @@
+module M {
+  import Core
+  import Integer
+  import Relations
+  relation Sum(x:Core::Integer,y:Core::Integer) semantics Relations::Classical {
+    term total:Core::Integer=Integer::add(x,y);
+  }
+}

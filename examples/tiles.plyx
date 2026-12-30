@@ -1,0 +1,10 @@
+import Core
+import Integer
+let boxes = 5
+let tilesPerBox = 4
+let unavailable = 2
+let required = 17
+let capacity = Integer::multiply(boxes, tilesPerBox)
+let usable = Integer::subtract(capacity, unavailable)
+fn result() -> Core::Integer = Integer::subtract(usable, required)
+entry result

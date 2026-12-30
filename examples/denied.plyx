@@ -1,0 +1,4 @@
+import Core
+import Console
+fn result() -> Core::Text = Console::write("hello")
+entry result

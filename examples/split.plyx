@@ -1,0 +1,7 @@
+import Core
+import Integer
+
+fn result(bill: Core::Integer, people: Core::Integer)
+  -> Core::Result::<Integer::Division, Integer::ZeroDivisor> =
+  Integer::divide(bill, people)
+entry result

@@ -1,0 +1,11 @@
+import Core
+import Text
+
+fn review(firstFrom: Core::Text, firstTo: Core::Text, secondFrom: Core::Text, secondTo: Core::Text)
+  -> Core::Text =
+  if (Text::equal(firstTo, secondTo)) { "Collision" }
+  else { if (Text::equal(firstTo, secondFrom)) {
+    if (Text::equal(secondTo, firstFrom)) { "Exchange" }
+    else { "Follow" }
+  } else { "Separate destinations" } }
+entry review

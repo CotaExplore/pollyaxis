@@ -1,0 +1,7 @@
+import Core
+import Integer
+
+fn result(balance: Core::Integer, bills: Core::Integer, reserve: Core::Integer)
+  -> Core::Integer =
+  Integer::subtract(Integer::subtract(balance, bills), reserve)
+entry result

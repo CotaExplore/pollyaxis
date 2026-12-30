@@ -1,0 +1,8 @@
+import Core
+import Integer
+
+fn residual(rain: Core::Integer, outflow: Core::Integer, rise: Core::Integer)
+  -> Core::Integer =
+  Integer::subtract(
+    Integer::subtract(rain, outflow), rise)
+entry residual

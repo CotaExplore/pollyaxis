@@ -1,0 +1,9 @@
+import Core
+import Integer
+
+fn residual(cm: Core::Integer, ms: Core::Integer)
+  -> Core::Integer =
+  Integer::subtract(
+    Integer::multiply(100, ms),
+    Integer::multiply(5, Integer::multiply(cm, cm)))
+entry residual

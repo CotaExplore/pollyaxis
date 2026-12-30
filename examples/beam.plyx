@@ -1,0 +1,8 @@
+import Core
+import Integer
+
+fn result(load: Core::Integer, position: Core::Integer, support: Core::Integer)
+  -> Core::Integer =
+  Integer::subtract(Integer::multiply(4, support),
+    Integer::multiply(load, position))
+entry result

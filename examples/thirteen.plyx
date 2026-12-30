@@ -1,0 +1,4 @@
+import Core
+import Scaling
+fn scaled() -> Core::Integer = Scaling::double(13)
+entry scaled

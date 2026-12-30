@@ -2,6 +2,21 @@
 
 Pollyaxis is an open-source, general-purpose language for nonlinear programming. You describe how the parts of a programme depend on one another. The engine uses those relationships to work out which calculations can proceed and which have to wait.
 
+## Run Pollyaxis from source
+
+Use Node.js 24.24.0, the version used for these examples. You need no npm packages. From a terminal with Git installed, run
+
+```sh
+git clone https://github.com/CotaExplore/pollyaxis.git
+cd pollyaxis
+node cli.mjs --version
+node cli.mjs check examples/hello.plyx
+node cli.mjs run examples/hello.plyx
+node cli.mjs run examples/twice.plyx
+```
+
+You should see `Hello, Pollyaxis!` and then `42`. In the handbook, substitute `node cli.mjs` for the installed command `pollyaxis` and include the path to each file. If you work inside the examples directory, use `node ../cli.mjs`.
+
 ## Which line has to come first?
 
 Open [twice.plyx](examples/twice.plyx) or save the programme below under that name. For a shorter example, [hello.plyx](examples/hello.plyx) returns a greeting.
@@ -18,7 +33,7 @@ fn result() -> Core::Integer = answer
 entry result
 ```
 
-With Pollyaxis installed, run `pollyaxis run twice.plyx`. The result is `42`. Although the answer appears first in the file, it depends on the value of `seed`. Move the seed declaration above the answer and run it again. You still get 42. Change the seed to 22 and you get 44.
+From the repository root, run `node cli.mjs run examples/twice.plyx`. The result is `42`. Although the answer appears first in the file, it depends on the value of `seed`. Move the seed declaration above the answer and run it again. You still get 42. Change the seed to 22 and you get 44.
 
 ## When neither change can come first
 
@@ -29,8 +44,8 @@ The programmer specifies what belongs together and which rules apply. When a pro
 Try both files from the examples directory. The check in [exchange.plyx](examples/exchange.plyx) passes. In [partial.plyx](examples/partial.plyx) both tickets name seat B, so the check fails with `E_MATH_REFUTED`. These programmes test the assignments without issuing tickets.
 
 ```sh
-pollyaxis check exchange.plyx
-pollyaxis check partial.plyx
+node ../cli.mjs check exchange.plyx
+node ../cli.mjs check partial.plyx
 ```
 
 ## Reconstructing an image
@@ -47,8 +62,26 @@ The Pollyaxis handbook, Draft 16, pages 220–222, uses the following requests. 
 
 The JSON files are inputs to the handbook’s query launcher. They are separate from command-line argument files. [Compare the recorded results](examples/scan-results.md).
 
-## Project status
+From the repository root, run
 
-The example uses Pollyaxis 0.32.4. This introduction accompanies development of the public source distribution. No installer is included here.
+```sh
+cd examples
+node query.mjs scan-rows.json
+node query.mjs scan-four.json
+node query.mjs scan-odd.json
+cd ..
+```
 
-[Website source](https://github.com/CotaExplore/pollyaxis_website)
+## Check the implementation
+
+Run `node tools/verify.mjs` to check the grammar, version, two starter programmes, both seating checks and the three queries. For a complete exchange that changes a configuration, run `node examples/collective/rota-demo.ts`. [Explore the other exercises](examples/README.md).
+
+This is the source distribution of the Pollyaxis 0.32.4 engine, build 42, with source profile 0.32.1. The [grammar](specification/source-profile.ebnf) is the identical K.4 text from both documents. The [generator](tools/generate-grammar.mjs) checks its digest and reproduces the engine’s grammar tables. Run `node tools/generate-grammar.mjs --check` to compare them without writing files. The original document hashes in the generated metadata identify the inputs used for Build 42.
+
+[Language engine](src/lib/pollyaxis) · [Command line](cli.mjs) · [Website and handbook source](https://github.com/CotaExplore/pollyaxis_website) · [Report a reproducible bug](https://github.com/CotaExplore/pollyaxis/issues)
+
+For a bug report, include the version, a minimal programme, the command, the expected result and the actual result. Remove personal data and credentials. Keep security-sensitive reports out of public issues.
+
+## Attribution
+
+Pollyaxis by CotaExplore. Unicode 18 data and the derived confusables table are accompanied by the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt). [Data manifest](src/lib/pollyaxis/unicode18-data/manifest.json) · [Table provenance](src/lib/pollyaxis/unicode18-data/confusables-extracted-manifest.json).

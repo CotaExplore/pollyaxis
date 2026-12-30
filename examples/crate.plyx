@@ -1,0 +1,9 @@
+import Core
+import Integer
+let length = 60
+let width = 40
+let height = 25
+let base = Integer::multiply(length, width)
+let capacity = Integer::multiply(base, height)
+fn result() -> Core::Integer = Integer::subtract(capacity, 60000)
+entry result

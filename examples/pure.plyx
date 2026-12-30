@@ -1,0 +1,4 @@
+import Core
+import Console
+fn result() -> Core::Result::<Console::WriteReceipt,Console::ConsoleError> = Console::write("hello")
+entry result

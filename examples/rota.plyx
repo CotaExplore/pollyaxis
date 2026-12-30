@@ -1,0 +1,10 @@
+import Core
+import Text
+
+fn review(fri: Core::Text, sat: Core::Text, sun: Core::Text)
+  -> Core::Text =
+  if (Text::equal(fri, sat)) { "Friday and Saturday clash" }
+  else { if (Text::equal(fri, sun)) { "Friday and Sunday clash" }
+    else { if (Text::equal(sat, sun)) { "Saturday and Sunday clash" }
+      else { "Three different engineers" } } }
+entry review

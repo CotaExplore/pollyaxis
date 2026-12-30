@@ -1,0 +1,7 @@
+import Core
+import Integer
+let seed = 21
+fn twice(x: Core::Integer) -> Core::Integer = Integer::add(x, x)
+let answer = twice(seed)
+fn result() -> Core::Integer = answer
+entry result

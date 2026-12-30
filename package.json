@@ -1,0 +1,12 @@
+{
+  "name": "pollyaxis-local",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "check": "node tools/check-source.ts",
+    "run:pollyaxis": "node --experimental-strip-types tools/run-source.ts"
+  }
+}

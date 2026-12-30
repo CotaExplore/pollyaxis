@@ -1,0 +1,8 @@
+import Core
+import Integer
+
+fn residual(epoch: Core::Integer, period: Core::Integer, observed: Core::Integer)
+  -> Core::Integer =
+  Integer::subtract(observed,
+    Integer::add(600, Integer::multiply(epoch, period)))
+entry residual

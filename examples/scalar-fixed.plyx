@@ -1,0 +1,3 @@
+import Dimensions
+fn result() -> Dimensions::Space::<Dimensions::ScalarStructure> = Dimensions::scalarSpace()
+entry result

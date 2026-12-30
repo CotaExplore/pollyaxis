@@ -1,0 +1,7 @@
+import Changes
+
+fn assessPair(before: Changes::Configuration,
+  a: Changes::Contribution, b: Changes::Contribution,
+  after: Changes::Configuration) -> Changes::Assessment =
+  Changes::assess(before, Changes::compose(
+    Changes::contribute(a), Changes::contribute(b)), after)

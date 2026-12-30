@@ -1,0 +1,7 @@
+import Core
+import Integer
+
+fn result(left: Core::Integer, centre: Core::Integer, right: Core::Integer)
+  -> Core::Integer =
+  Integer::add(left, Integer::add(centre, right))
+entry result

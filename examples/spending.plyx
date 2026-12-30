@@ -1,0 +1,16 @@
+import Core
+import Integer
+import Collections
+import List
+
+fn plus(a: Core::Integer, b: Core::Integer) -> Core::Integer =
+  Integer::add(a, b)
+
+let empty = Collections::List::Empty::<Core::Integer>()
+let parking = Collections::List::Item(180, empty)
+let bus = Collections::List::Item(350, parking)
+let costs = Collections::List::Item(225, bus)
+let spent = List::foldLeft(plus, 0, costs)
+let limit = 1000
+fn result() -> Core::Integer = Integer::subtract(limit, spent)
+entry result

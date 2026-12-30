@@ -1,0 +1,6 @@
+import Core
+import Integer
+
+fn volume(x: Core::Integer, y: Core::Integer, z: Core::Integer)
+  -> Core::Integer = Integer::multiply(Integer::multiply(x, y), z)
+entry volume

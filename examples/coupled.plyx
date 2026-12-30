@@ -1,0 +1,10 @@
+module Coupled {
+  import Core
+  import Integer
+  import Relations
+  relation Pair(x: Core::Integer, y: Core::Integer)
+      semantics Relations::Classical {
+    term sum: Core::Integer = Integer::add(x, y);
+    term product: Core::Integer = Integer::multiply(x, y);
+  }
+}

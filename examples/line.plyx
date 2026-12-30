@@ -1,0 +1,10 @@
+import Core
+import Text
+
+fn review(part: Core::Text, fixture: Core::Text, recipe: Core::Text)
+  -> Core::Text =
+  if (Text::equal(part, fixture)) {
+    if (Text::equal(part, recipe)) { "Matching setup" }
+    else { "Change the recipe" }
+  } else { "Change the fixture" }
+entry review

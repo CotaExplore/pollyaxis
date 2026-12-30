@@ -1,0 +1,9 @@
+import Core
+import Integer
+let start = 540
+let duration = 75
+let walk = 15
+let departure = 620
+let ready = Integer::add(start, Integer::add(duration, walk))
+fn result() -> Core::Integer = Integer::subtract(departure, ready)
+entry result

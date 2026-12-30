@@ -1,0 +1,12 @@
+module Ask {
+  import Core
+  import Relations
+  fn query(d: Relations::Description::<Core::Integer>,
+    s: Relations::Bindings::<Core::Integer>,
+    o: Relations::Observations::<Core::Integer>,
+    q: Relations::QueryContract::<Core::Integer>)
+    -> Relations::QueryResult::<Core::Integer> =
+    Relations::solve(d, s, o, q)
+  export { query }
+}
+entry Ask::query

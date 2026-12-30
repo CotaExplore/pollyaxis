@@ -1,0 +1,8 @@
+import Core
+import Integer
+let days = 10
+let train = Integer::multiply(days, 450)
+let bus = Integer::multiply(days, 300)
+let fee = Integer::multiply(days, 12)
+fn result() -> Core::Integer = Integer::add(train, Integer::add(bus, fee))
+entry result

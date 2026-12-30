@@ -1,0 +1,8 @@
+import Core
+import Integer
+
+fn result(front: Core::Integer, rear: Core::Integer)
+  -> Core::Integer =
+  Integer::subtract(Integer::multiply(60, front),
+    Integer::multiply(40, rear))
+entry result

@@ -1,0 +1,9 @@
+import Core
+import Text
+
+fn review(sessionOne: Core::Text, sessionTwo: Core::Text, accessible: Core::Text)
+  -> Core::Text =
+  if (Text::equal(sessionOne, sessionTwo)) { "Double booking" }
+  else { if (Text::equal(sessionOne, accessible)) { "Suitable rooms" }
+    else { "First session needs step-free access" } }
+entry review

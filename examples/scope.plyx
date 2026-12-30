@@ -1,0 +1,12 @@
+module Night {
+  import Core
+  import Integer
+  import Relations
+  relation Plan(x: Core::Integer, y: Core::Integer, z: Core::Integer)
+      semantics Relations::Classical {
+    term time: Core::Integer =
+      Integer::add(x, Integer::add(y, z));
+    term energy: Core::Integer = Integer::add(x,
+      Integer::add(Integer::multiply(2, y), Integer::multiply(3, z)));
+  }
+}

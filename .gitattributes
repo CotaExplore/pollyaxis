@@ -1,0 +1,5 @@
+* -text
+*.ts diff
+*.mjs diff
+*.plyx diff
+*.md diff

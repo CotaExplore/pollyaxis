@@ -1,0 +1,25 @@
+{
+ "source": "bikes.plyx",
+ "relation": "module:Hire::HireCost",
+ "domains": {
+  "hours": [
+   0,
+   6
+  ],
+  "fee": [
+   0,
+   3
+  ],
+  "cost": [
+   0,
+   15
+  ]
+ },
+ "given": {
+  "fee": 1,
+  "cost": 9
+ },
+ "show": [
+  "hours"
+ ]
+}

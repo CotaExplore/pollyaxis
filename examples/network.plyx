@@ -1,0 +1,10 @@
+import Core
+import Text
+
+fn review(primary: Core::Text, backup: Core::Text, outage: Core::Text)
+  -> Core::Text =
+  if (Text::equal(primary, outage)) { "Primary route affected" }
+  else { if (Text::equal(backup, outage)) { "Backup route affected" }
+    else { if (Text::equal(primary, backup)) { "Shared route" }
+      else { "Two distinct routes available" } } }
+entry review

@@ -1,0 +1,9 @@
+module Plan {
+  import Core
+  import Integer
+  import Relations
+  relation Ready(arrival: Core::Integer, walk: Core::Integer)
+      semantics Relations::Classical {
+    term ready: Core::Integer = Integer::add(arrival, walk);
+  }
+}

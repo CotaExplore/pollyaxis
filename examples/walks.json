@@ -1,0 +1,25 @@
+{
+  "source": "arrive.plyx",
+  "relation": "module:Plan::Ready",
+  "domains": {
+    "arrival": [
+      605,
+      615
+    ],
+    "walk": [
+      5,
+      15
+    ],
+    "ready": [
+      610,
+      630
+    ]
+  },
+  "given": {
+    "ready": 620
+  },
+  "show": [
+    "arrival",
+    "walk"
+  ]
+}
