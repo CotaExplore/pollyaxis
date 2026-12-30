@@ -460,12 +460,19 @@ Reindexing is pure. It does not mutate its source, change every alias of an axis
 
 <a id="figure-body-reindexing-map"></a>
 
-```mermaid
+![Reindexing from U through Q to T](figures/figure-5-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart TB
   U["U · target coordinate domain"] -->|"ρ · total read map"| Q["Q · source coordinate domain"]
   Q -->|"v"| T["T · element domain"]
   U -->|"Rρ(v)"| T
 ```
+
+</details>
 
 **Figure 5.1. Reindexing through a total read map.** Reindexing reads through the total map $`\rho`$ from target coordinates to source coordinates. Both routes from $`U`$ to $`T`$ give the same value. Arrows denote mathematical maps.
 
@@ -752,7 +759,12 @@ Each admitted conclusion retains a witness to its starting justification or rule
 
 <a id="figure-body-alternative-justifications"></a>
 
-```mermaid
+![Combining joint premises and alternative justifications](figures/figure-9-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart TB
   subgraph roots["Admitted starting justifications"]
     a["a"]
@@ -769,6 +781,8 @@ flowchart TB
   ab_rule --> q["q"]
   c_rule --> q
 ```
+
+</details>
 
 **Figure 9.1. Joint premises and alternative justifications.** Finite positive example: $`a`$, $`b`$ and $`c`$ have admitted starting justifications in one compatible assumption context. Each checked rule is applicable in $`C`$. The first derivation of $`q`$ requires both $`a`$ and $`b`$; the second requires $`c`$. Arrows show support dependencies.
 
@@ -866,7 +880,12 @@ The first expression applies generic arguments and calls the resulting expressio
 
 <a id="figure-body-postfix-structures"></a>
 
-```mermaid
+![A call following generic application](figures/figure-11-1a.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart LR
   subgraph parse_1["f::&lt;A&gt;(x)"]
     direction LR
@@ -877,7 +896,14 @@ flowchart LR
   end
 ```
 
-```mermaid
+</details>
+
+![Indexing the result of a call](figures/figure-11-1b.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart LR
   subgraph parse_2["f(x)[A]"]
     direction LR
@@ -888,7 +914,14 @@ flowchart LR
   end
 ```
 
-```mermaid
+</details>
+
+![Calling the result of indexing](figures/figure-11-1c.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart LR
   subgraph parse_3["f[A](x)"]
     direction LR
@@ -898,6 +931,8 @@ flowchart LR
     index3 ---|"index"| A3["A"]
   end
 ```
+
+</details>
 
 **Figure 11.1. Postfix parse structures.** The three postfix forms have different parse structures. Lines connect each form to its immediate syntactic parts.
 
@@ -1152,7 +1187,12 @@ Let $`d`$ be a complete identified description, $`C\Rightarrow_d C'`$ its admitt
 
 <a id="figure-body-transition-correspondence"></a>
 
-```mermaid
+![Correspondence between an implementation commitment and its semantic witness](figures/figure-15-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart TB
   subgraph implementation["Implementation realisation"]
     direction LR
@@ -1165,6 +1205,8 @@ flowchart TB
   s -.-|"I(s,C)"| C
   s_prime -.-|"I(s′,C′)"| C_prime
 ```
+
+</details>
 
 **Figure 15.1. Implementation and semantic commitments.** Given $`\mathcal I(s,C)`$, a committed implementation change must have a corresponding admitted and evidenced semantic transition for the same complete description $`d`$. Dashed links denote $`\mathcal I`$; $`C'`$ is the required witness.
 
@@ -2104,7 +2146,12 @@ allows `000`, `011`, `101` and `110`. Each projection onto two coordinates conta
 
 <a id="figure-fig-b3-parity-projections"></a>
 
-```mermaid
+![The three pairwise projections of the parity relation](figures/figure-B-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 %% fig-b3-parity-projections
 %% Source: B.3
 flowchart TB
@@ -2120,6 +2167,8 @@ flowchart TB
   xz --> join
   yz --> join
 ```
+
+</details>
 
 **Figure B.1. Pairwise projections of the parity relation.** Each two-coordinate projection contains all four Boolean pairs. Joining the three projections admits all eight triples and loses the original parity condition. This informative example concerns the stated projections; other encodings can preserve the condition (B.3).
 
@@ -2228,7 +2277,12 @@ Guarino and Guizzardi distinguish one height relationship from the different com
 
 <a id="figure-fig-b10-complete-change"></a>
 
-```mermaid
+![Preserving a sum through a joint change](figures/figure-B-2.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 %% fig-b10-complete-change
 %% Source: B.10, D.10.8
 flowchart TB
@@ -2242,6 +2296,8 @@ flowchart TB
     y_only["(4,3); x+y=7"]
   end
 ```
+
+</details>
 
 **Figure B.2. Joint preservation of the complete condition.** The complete change from $`(4,6)`$ to $`(7,3)`$ preserves $`x+y=10`$. Either isolated coordinate change violates that condition. The isolated cases are separate comparisons; complete assessment requires no such intermediate assignment. Transition permission and identity continuity retain their separate judgements (B.10).
 
@@ -3080,7 +3136,12 @@ For a route `r`, write `Guard_r(a)` for its guard, `Req_r(a)` for its argument r
 
 <a id="figure-fig-d44-observation-routes"></a>
 
-```mermaid
+![Dependencies of demand for an observation of a call](figures/figure-D-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 %% fig-d44-observation-routes
 %% Source: D.4.4, D.4.4.1
 flowchart TB
@@ -3100,6 +3161,8 @@ flowchart TB
   route_r --> precondition
   route_r --> arguments
 ```
+
+</details>
 
 **Figure D.1. Logical structure of observation demand.** An established call observation requires $`Need(h,\mathsf{callable})`$ and at least one complete sufficient route. Conditions within each route are conjunctive. The branches show logical dependence and specify no checking or execution order (D.4.4).
 
@@ -3471,7 +3534,12 @@ A certificate contains its target descriptor, the theorem instance used for inte
 
 <a id="figure-fig-d89-interpretation-evidence"></a>
 
-```mermaid
+![Evidence connecting source matching with observations](figures/figure-D-2.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 %% fig-d89-interpretation-evidence
 %% Source: D.8.2, D.8.3, D.8.8, D.8.9, D.8.9.1, D.8.9.2, D.8.9.4
 flowchart TB
@@ -3490,6 +3558,8 @@ flowchart TB
   denotation -->|specified meaning| observation
   realisation -->|required| observation
 ```
+
+</details>
 
 **Figure D.2. Source, interpretation evidence and requested observations.** Source matching and checking the theorem’s required premises establish the basis for the admitted interpretation. A requested executable observation also needs its realisation procedure and evidence. Arrows show these semantic and evidential dependencies (D.8.2–D.8.3, D.8.8–D.8.9).
 
@@ -3623,7 +3693,12 @@ The monotonicity and lattice obligations are established on this complete finite
 
 <a id="figure-fig-d106-fixed-point-choices"></a>
 
-```mermaid
+![Least and greatest fixed points of two maps on a finite powerset](figures/figure-D-3.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 %% fig-d106-fixed-point-choices
 %% Source: D.10.6, D.8.5
 flowchart BT
@@ -3651,6 +3726,8 @@ flowchart BT
   end
 %% Lines denote inclusion upwards. The first map has no unique solution.
 ```
+
+</details>
 
 **Figure D.3. Fixed-point choices in the stated finite lattice.** The two panels use the powerset of `{red,blue}`, ordered by inclusion. Lines show inclusion upward. For `F(X)=X`, every subset is fixed, with the empty set selected by `least` and the whole set by `greatest`. For `F(X)=X union {red}`, `least` selects `{red}` and `greatest` selects `{red,blue}` (D.10.6).
 
@@ -4043,7 +4120,12 @@ The classification belongs to the language rule generating an obligation. A sour
 
 <a id="figure-appendix-obligation-boundaries"></a>
 
-```mermaid
+![Which obligations can reach execution](figures/figure-F-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart TB
     rule["Obligation classification by its language rule"]
     static["Static-required"]
@@ -4059,6 +4141,8 @@ flowchart TB
     runtime -->|established| runtime_discharged
     runtime -->|unresolved| runtime_unresolved
 ```
+
+</details>
 
 **Figure F.1. Obligation discharge boundaries.** The generating language rule fixes an obligation's classification and protected use. Static-required obligations must be discharged before crossing the execution boundary; runtime-checkable obligations may cross unresolved only as their rule permits and must be discharged before the protected use. For `g implies P`, sufficient discharge is applicable proof that `g` is inactive or applicable evidence for `P` where `g` is active. Failure to prove `g` does not establish inactivity, and an inactive guard does not repair an unrelated schema defect. The figure shows established and unresolved evidence; the other outcomes retain F.7's diagnostic distinctions (Sections 15.3–15.3.1; F.6–F.7).
 
@@ -4299,7 +4383,12 @@ Borrowing, release and transfer are operations whose complete relations specify 
 
 <a id="figure-appendix-resource-origin-after-close"></a>
 
-```mermaid
+![Two aliases of a resource before and after close](figures/figure-H-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart LR
     subgraph before["Before close"]
         direction TB
@@ -4319,6 +4408,8 @@ flowchart LR
     end
     before_resource -->|Files::close: successful committed close| after_resource
 ```
+
+</details>
 
 **Figure H.1. Resource origin across a successful close.** Illustrative aliases $`a`$ and $`b`$ retain resource origin $`R`$ across a successful committed `Files::close`. Each origin arrow identifies the reference target; the connecting arrow represents the successful close. Validity before close follows the resource contract. After this outcome, further protected uses are invalid under that contract (H.4; J.7).
 
@@ -4500,7 +4591,12 @@ Evidence that this relation holds is separate from its mathematical definition. 
 
 <a id="figure-appendix-complete-commitment"></a>
 
-```mermaid
+![Conditions for committing a complete change](figures/figure-I-1.svg)
+
+<details>
+<summary>Diagram source · Mermaid</summary>
+
+```text
 flowchart TB
     admissibility["Admissibility of (C, d, C′) established"]
     conditions["Every condition required before effect discharged"]
@@ -4514,6 +4610,8 @@ flowchart TB
     start --> commit
     commit --> result
 ```
+
+</details>
 
 **Figure I.1. Requirements for complete commitment.** The dashed arrows show two conditions required jointly for the realised transition `C =>_d C'`. Admissibility is the complete relation defined in I.6. The solid arrows show one semantic commitment of the complete result. A failed or unresolved proposal leaves the established configuration unchanged, subject to H.7's explicit semantics for an already admitted observable external attempt.
 
