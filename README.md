@@ -2,9 +2,9 @@
 
 Pollyaxis is an open-source, general-purpose language for nonlinear programming. You describe how the parts of a programme depend on one another. The engine uses those relationships to work out which calculations can proceed and which have to wait.
 
-[Technical specification 0.32.4](specification/technical-specification.md) · [Handbook examples](examples/README.md) · [Laboratory](laboratory/README.md) · [Licence status](LICENSING.md) · [Security reporting](SECURITY.md)
+[Technical specification 0.32.4](specification/technical-specification.md) · [Handbook examples](examples/README.md) · [Laboratory](laboratory/README.md) · [Licences](LICENSE.md) · [Security reporting](SECURITY.md)
 
-This development snapshot has no project-wide licence grant or supported installer. See the licence status for individual components.
+The engine and command line use Apache 2.0. Original manual prose uses CC BY 4.0. The two designated starters use MIT-0. See the [licence scope and exclusions](LICENSE.md). This development snapshot has no supported installer.
 
 ## Run Pollyaxis from source
 
@@ -100,4 +100,4 @@ For a bug report, include the version, a minimal programme, the command, the exp
 
 ## Attribution
 
-Pollyaxis by CotaExplore. See [licence status and credits](LICENSING.md) for the language, documentation, examples and [laboratory components](laboratory/THIRD-PARTY-NOTICES.txt). Unicode 18 data and the derived confusables table are accompanied by the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt). [Data manifest](src/lib/pollyaxis/unicode18-data/manifest.json) · [Table provenance](src/lib/pollyaxis/unicode18-data/confusables-extracted-manifest.json).
+Pollyaxis by CotaExplore. See [licences and credits](LICENSING.md) for the language, documentation, examples and [laboratory components](laboratory/THIRD-PARTY-NOTICES.txt). Unicode 18 data and the derived confusables table are accompanied by the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt). [Data manifest](src/lib/pollyaxis/unicode18-data/manifest.json) · [Table provenance](src/lib/pollyaxis/unicode18-data/confusables-extracted-manifest.json).
