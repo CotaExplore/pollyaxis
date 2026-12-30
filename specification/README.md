@@ -1,6 +1,6 @@
 # Research references for Pollyaxis 0.32.4
 
-[Research notes](../research/README.md) · [Academic references](../research/sources.md) · [Integrated grammar](source-profile.ebnf)
+[Technical specification 0.32.4](technical-specification.md) · [Research notes](../research/README.md) · [Academic references](../research/sources.md) · [Integrated grammar](source-profile.ebnf)
 
 The section numbers follow the technical specification. The investigation links preserve the subject mapping in Appendix A.1. Follow a number to see the design question, the relevant engine code and its bibliography.
 

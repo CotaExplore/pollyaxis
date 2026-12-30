@@ -78,11 +78,11 @@ The numbered investigations have their own bibliographies. The groups below reta
 
 **[RS-25]** Radul, A.A. (2009). *Propagation Networks: A Flexible and Expressive Substrate for Computation*. PhD thesis, Massachusetts Institute of Technology. https://groups.csail.mit.edu/genesis/papers/radul%202009.pdf. Relevant material: §§4.1–4.2 and Figure 4-1.
 
-**[RS-26]** Meseguer, J. and Talcott, C. (1999). ‘A Partial Order Event Model for Concurrent Objects’. In Baeten, J.C.M. and Mauw, S. (eds), *CONCUR’99: Concurrency Theory*. LNCS 1664. Springer, pp. 415–430. DOI: https://doi.org/10.1007/3-540-48320-9_29. Publisher record and abstract: https://link.springer.com/chapter/10.1007/3-540-48320-9_29. The claim in B.13.1 is confined to the published abstract; the more detailed paper analysis is recorded in [P-R1R2], R1.3.
+**[RS-26]** Meseguer, J. and Talcott, C. (1999). ‘A Partial Order Event Model for Concurrent Objects’. In Baeten, J.C.M. and Mauw, S. (eds), *CONCUR’99: Concurrency Theory*. LNCS 1664. Springer, pp. 415–430. DOI: https://doi.org/10.1007/3-540-48320-9_29. Publisher record and abstract: https://link.springer.com/chapter/10.1007/3-540-48320-9_29. The claim in B.13.1 is confined to the published abstract.
 
 **[RS-27]** Jackson, D., Shlyakhter, I. and Sridharan, M. (2003). *Alloy: a logical modelling language*. Presentation at ZB 2003, Turku, 4 June. https://people.csail.mit.edu/dnj/talks/zb2003/zb2003.noanim.pdf. Relevant material: slides 6–10. This source is a presentation, not a journal article.
 
-**[RS-28]** Bird, R., de Moor, O. and Hoogendijk, P. (1996). ‘Generic functional programming with types and relations’. *Journal of Functional Programming*, 6(1), pp. 1–28. DOI: https://doi.org/10.1017/S0956796800001556. Author manuscript: https://www.cs.ox.ac.uk/people/richard.bird/online/BirdHoogendijkDeMoor1996Generic.pdf. Relevant material: §§5–6, as reported in [P-R1R2], W1–W4. The publication identity was checked; the retrieved manuscript text was garbled and the mathematical passages were not independently rechecked.
+**[RS-28]** Bird, R., de Moor, O. and Hoogendijk, P. (1996). ‘Generic functional programming with types and relations’. *Journal of Functional Programming*, 6(1), pp. 1–28. DOI: https://doi.org/10.1017/S0956796800001556. Author manuscript: https://www.cs.ox.ac.uk/people/richard.bird/online/BirdHoogendijkDeMoor1996Generic.pdf. Relevant material: §§5–6, as reported indirectly in B.13.3. The publication identity was checked; the retrieved manuscript text was garbled and the mathematical passages were not independently rechecked.
 
 ## Functions and recursion
 

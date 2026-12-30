@@ -2,6 +2,10 @@
 
 Pollyaxis is an open-source, general-purpose language for nonlinear programming. You describe how the parts of a programme depend on one another. The engine uses those relationships to work out which calculations can proceed and which have to wait.
 
+[Technical specification 0.32.4](specification/technical-specification.md) · [Handbook examples](examples/README.md) · [Laboratory](laboratory/README.md) · [Licence status](LICENSING.md) · [Security reporting](SECURITY.md)
+
+This development snapshot has no project-wide licence grant or supported installer. See the licence status for individual components.
+
 ## Run Pollyaxis from source
 
 Use Node.js 24.24.0, the version used for these examples. You need no npm packages. From a terminal with Git installed, run
@@ -90,10 +94,10 @@ This is the source distribution of the Pollyaxis 0.32.4 engine, build 42, with s
 
 [Language engine](src/lib/pollyaxis) · [Command line](cli.mjs) · [Website and handbook source](https://github.com/CotaExplore/pollyaxis_website) · [Report a reproducible bug](https://github.com/CotaExplore/pollyaxis/issues)
 
-For a bug report, include the version, a minimal programme, the command, the expected result and the actual result. Remove personal data and credentials. Keep security-sensitive reports out of public issues.
+For a bug report, include the version, a minimal programme, the command, the expected result and the actual result. Remove personal data and credentials. Follow the [private reporting instructions](SECURITY.md) for a suspected security problem.
 
 [Research behind Pollyaxis](research/README.md) · [References by specification section](specification/README.md)
 
 ## Attribution
 
-Pollyaxis by CotaExplore. Unicode 18 data and the derived confusables table are accompanied by the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt). [Data manifest](src/lib/pollyaxis/unicode18-data/manifest.json) · [Table provenance](src/lib/pollyaxis/unicode18-data/confusables-extracted-manifest.json).
+Pollyaxis by CotaExplore. See [licence status and credits](LICENSING.md) for the language, documentation, examples and [laboratory components](laboratory/THIRD-PARTY-NOTICES.txt). Unicode 18 data and the derived confusables table are accompanied by the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt). [Data manifest](src/lib/pollyaxis/unicode18-data/manifest.json) · [Table provenance](src/lib/pollyaxis/unicode18-data/confusables-extracted-manifest.json).

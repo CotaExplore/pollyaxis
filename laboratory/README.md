@@ -23,3 +23,7 @@ The service listens on the loopback address only. No account or central database
 ## Source
 
 The accompanying UI changes are in src/components/lab/draft.tsx, shell.tsx, workbench.tsx and the eight analysis station components. The source files can be copied into a development copy of the Version 42 standalone laboratory and rebuilt with its original pinned toolchain. The source tree in this run package is a runtime subset, not the development archive.
+
+## Third-party notices
+
+The [browser component notices](THIRD-PARTY-NOTICES.txt) also appear in the source of Laboratory.html. The engine includes the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt).
