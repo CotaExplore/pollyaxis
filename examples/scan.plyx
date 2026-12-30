@@ -1,0 +1,14 @@
+module Image {
+  import Core
+  import Integer
+  import Relations
+  relation Scan(a: Core::Integer, b: Core::Integer,
+                c: Core::Integer, d: Core::Integer)
+      semantics Relations::Classical {
+    term top: Core::Integer = Integer::add(a, b);
+    term bottom: Core::Integer = Integer::add(c, d);
+    term left: Core::Integer = Integer::add(a, c);
+    term right: Core::Integer = Integer::add(b, d);
+    term diagonal: Core::Integer = Integer::add(a, d);
+  }
+}

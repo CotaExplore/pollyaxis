@@ -1,0 +1,55 @@
+{
+  "source": "scan.plyx",
+  "relation": "module:Image::Scan",
+  "domains": {
+    "a": [
+      0,
+      2
+    ],
+    "b": [
+      0,
+      2
+    ],
+    "c": [
+      0,
+      2
+    ],
+    "d": [
+      0,
+      2
+    ],
+    "top": [
+      0,
+      4
+    ],
+    "bottom": [
+      0,
+      4
+    ],
+    "left": [
+      0,
+      4
+    ],
+    "right": [
+      0,
+      4
+    ],
+    "diagonal": [
+      0,
+      4
+    ]
+  },
+  "given": {
+    "top": 2,
+    "bottom": 2,
+    "left": 2,
+    "right": 2
+  },
+  "show": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "diagonal"
+  ]
+}
