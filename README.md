@@ -82,6 +82,8 @@ This is the source distribution of the Pollyaxis 0.32.4 engine, build 42, with s
 
 For a bug report, include the version, a minimal programme, the command, the expected result and the actual result. Remove personal data and credentials. Keep security-sensitive reports out of public issues.
 
+[Research behind Pollyaxis](research/README.md) · [References by specification section](specification/README.md)
+
 ## Attribution
 
 Pollyaxis by CotaExplore. Unicode 18 data and the derived confusables table are accompanied by the [Unicode licence and copyright notice](src/lib/pollyaxis/unicode18-data/LICENSE.txt). [Data manifest](src/lib/pollyaxis/unicode18-data/manifest.json) · [Table provenance](src/lib/pollyaxis/unicode18-data/confusables-extracted-manifest.json).

@@ -1,5 +1,7 @@
 # Further reading
 
+See [collective change](../research/investigation-43.md) and [composition](../research/investigation-44.md) for the reasoning behind the examples.
+
 ## Aerodynamics
 
 NASA Glenn Research Center, [Generalized Center of Pressure](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/generalized-center-of-pressure/) and [Drag Equation](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/). The three-patch pressure model approximates the vertical pressure force alone. The whole-car and pressure figures are invented for teaching and do not describe a tested vehicle.
