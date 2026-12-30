@@ -1,10 +1,10 @@
 # Pollyaxis
 
-Pollyaxis is an open-source, general-purpose language for nonlinear programming. You describe how the parts of a programme depend on one another. The engine uses those relationships to work out which calculations can proceed and which have to wait.
+Pollyaxis is an open-source, general-purpose nonlinear programming language. You describe how the parts of a programme depend on one another. The engine uses those relationships to work out which calculations can proceed and which have to wait.
 
 [Technical specification 0.32.4](specification/technical-specification.md) · [Handbook examples](examples/README.md) · [Laboratory](laboratory/README.md) · [Licences](LICENSE.md) · [Security reporting](SECURITY.md)
 
-The engine and command line use Apache 2.0. Original manual prose uses CC BY 4.0. The two designated starters use MIT-0. See the [licence scope and exclusions](LICENSE.md). This development snapshot has no supported installer.
+The engine and command line use Apache 2.0. Original manual prose uses CC BY 4.0. Original teaching examples and their supporting files use MIT-0. See the [licence scope and exclusions](LICENSE.md). This development snapshot has no supported installer.
 
 ## Run Pollyaxis from source
 
@@ -88,7 +88,7 @@ cd ..
 
 ## Check the implementation
 
-Run `node tools/verify.mjs` to check the grammar, version, two starter programmes, both seating checks and the three queries. For a complete exchange that changes a configuration, run `node examples/collective/rota-demo.ts`. [Explore the other exercises](examples/README.md).
+Run `node tools/verify.mjs` to check the grammar, version, two starter programmes, both seating checks and the three queries. To commit the seat exchange in memory, run `node examples/collective/seats.ts`. For a three-way rota change, run `node examples/collective/rota-demo.ts`. [Explore the other exercises](examples/README.md).
 
 This is the source distribution of the Pollyaxis 0.32.4 engine, build 42, with source profile 0.32.1. The [grammar](specification/source-profile.ebnf) is the identical K.4 text from both documents. The [generator](tools/generate-grammar.mjs) checks its digest and reproduces the engine’s grammar tables. Run `node tools/generate-grammar.mjs --check` to compare them without writing files. The original document hashes in the generated metadata identify the inputs used for Build 42.
 

@@ -4,7 +4,7 @@
 
 Two ticket holders can exchange seats even though assigning either new seat alone would double-book it.
 
-[Related engine code](../src/lib/pollyaxis/source-execution.ts) · [Worked example](../examples/exchange.plyx)
+[Related engine code](../src/lib/pollyaxis/source-execution.ts) · [Check the proposed seats](../examples/exchange.plyx) · [Run the complete exchange](../examples/README.md#from-a-possible-answer-to-an-actual-change)
 
 Specification sections listing this investigation in Appendix A.1 — [1](../specification/README.md#section-1), [15](../specification/README.md#section-15).
 

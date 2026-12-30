@@ -18,7 +18,9 @@ The original prose of the [technical specification](specification/technical-spec
 
 ## MIT No Attribution
 
-The [MIT-0 licence](LICENSES/MIT-0.txt) applies to [hello.plyx](examples/hello.plyx), [twice.plyx](examples/twice.plyx) and their matching starter templates. This includes the same starter text when copied by the command line or reproduced in a guide. Other example programmes and datasets have no general MIT-0 designation.
+The [MIT-0 licence](LICENSES/MIT-0.txt) covers all original Pollyaxis teaching examples. This includes every example programme, starter template, sample input, query helper, supporting script and demonstration driver in [examples](examples/), including its subdirectories. It also covers the same material in earlier distributions, including the [Build 42 download](https://github.com/CotaExplore/pollyaxis/tree/ebd21230f47c090d84e02151e4b31678c89fa8ca), and original example code in the handbook, website and language reference. You may copy, adapt and redistribute these examples without attribution.
+
+This grant covers the examples themselves. Imported engine components, specification code, surrounding prose and third-party material keep their respective terms. It does not extend to unrelated datasets or data supplied by users.
 
 ## Scope and existing notices
 

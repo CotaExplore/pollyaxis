@@ -8,7 +8,7 @@ The [licence notice](LICENSE.md) defines which terms apply to each part of this 
 | --- | --- |
 | Engine, command line, development tools, tests, reusable grammar and specification code | [Apache License 2.0](LICENSES/Apache-2.0.txt) |
 | Original prose of the technical specification and manuals | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
-| [hello.plyx](examples/hello.plyx), [twice.plyx](examples/twice.plyx) and their matching templates | [MIT No Attribution](LICENSES/MIT-0.txt) |
+| [Original teaching examples](examples/), templates, sample inputs, query helpers and demonstration drivers | [MIT No Attribution](LICENSES/MIT-0.txt) |
 
 For the web handbook and reference guide, see the [website licence notice](https://github.com/CotaExplore/pollyaxis_website/blob/main/LICENSE.md). Only CotaExplore designates official Pollyaxis editions.
 
