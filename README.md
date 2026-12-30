@@ -17,6 +17,16 @@ node cli.mjs run examples/twice.plyx
 
 You should see `Hello, Pollyaxis!` and then `42`. In the handbook, substitute `node cli.mjs` for the installed command `pollyaxis` and include the path to each file. If you work inside the examples directory, use `node ../cli.mjs`.
 
+## Run the laboratory
+
+With Node.js 24.24.0, run the following from the repository root and open [the local laboratory](http://127.0.0.1:8765/).
+
+```sh
+node laboratory/tools/serve-standalone.ts
+```
+
+Use **Save file** to keep your work before reloading or closing the page. Use **Open file** to continue later. [Laboratory instructions](laboratory/README.md)
+
 ## Which line has to come first?
 
 Open [twice.plyx](examples/twice.plyx) or save the programme below under that name. For a shorter example, [hello.plyx](examples/hello.plyx) returns a greeting.

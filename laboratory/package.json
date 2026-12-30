@@ -1,0 +1,44 @@
+{
+  "name": "pollyaxis-local",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "lucide-react": "0.510.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "vite": "8.3.4"
+  },
+  "scripts": {
+    "build": "vite build && node inline.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/lib/pollyaxis/*.test.ts\"",
+    "grammar": "node tools/generate-grammar.mjs --check",
+    "check": "node tools/check-source.ts",
+    "verify": "npm run typecheck && npm run grammar && npm test && npm run build",
+    "test:pollyaxis:source": "node --experimental-strip-types --test src/lib/pollyaxis/*.test.ts",
+    "check:pollyaxis:grammar": "node tools/generate-grammar.mjs --check",
+    "check:pollyaxis:source": "node --experimental-strip-types tools/check-source.ts",
+    "typecheck:pollyaxis": "tsc --project tsconfig.pollyaxis.json",
+    "check:pollyaxis:static": "node --experimental-strip-types tools/check-source.ts --static --standard-interfaces",
+    "test:pollyaxis:static": "node --experimental-strip-types --test src/lib/pollyaxis/static.test.ts",
+    "check:pollyaxis:math": "node --experimental-strip-types tools/check-source.ts --math --standard-interfaces",
+    "run:pollyaxis": "node --experimental-strip-types tools/run-source.ts",
+    "test:pollyaxis:math": "node --experimental-strip-types --test src/lib/pollyaxis/mathematics.test.ts",
+    "test:pollyaxis:conformance": "node --experimental-strip-types tools/run-conformance.mjs",
+    "test:pollyaxis:conformance-recorder": "node --test tools/conformance/recorder.test.mjs",
+    "build:dev": "vite build --mode development && node inline.mjs",
+    "dev": "npm run build && node tools/serve-standalone.ts",
+    "preview": "node tools/serve-standalone.ts",
+    "check:atlas": "node tools/generate-station-reference.mjs specification/Pollyaxis_Programming_Language_Technical_Specification.md --check",
+    "test:atlas": "POLLYAXIS_CURRENT_SPECIFICATION=specification/Pollyaxis_Programming_Language_Technical_Specification.md node --test tools/task13-reference-generator.test.mjs"
+  }
+}

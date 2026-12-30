@@ -1,0 +1,51 @@
+export type ReferenceStatus = "normative" | "informative research" | "controlled reference" | "implementation";
+export type ReferenceCategory = "language clause" | "interface" | "diagnostic" | "research" | "glossary" | "syntax" | "engine interface";
+export type StationReferenceEntry = {
+  id: string;
+  title: string;
+  text: string;
+  status: ReferenceStatus;
+  category: ReferenceCategory;
+  diagnosticCodes: string[];
+  sourceStartLine: number;
+  sourceEndLine: number;
+};
+export type ReferenceSource = { path: string; sha256: string };
+export type ReferenceLocation = { path: string; line: number; text: string };
+export type ReferenceIndexItem = {
+  id: string;
+  title: string;
+  text: string;
+  status: ReferenceStatus;
+  category: ReferenceCategory;
+  clauses: string[];
+  sourceClause?: string;
+  sourceStartLine?: number;
+  sourceEndLine?: number;
+  aliases: string[];
+  diagnosticCodes: string[];
+  locations?: ReferenceLocation[];
+  implementation?: {
+    profile: string;
+    module: string;
+    moduleRevision: string;
+    moduleDigest: string;
+    origin: string;
+    visibility: "published" | "opaque signature dependency";
+    declaration: Record<string, unknown>;
+  };
+};
+export type StationReference = {
+  schema: "pollyaxis.station-reference/1";
+  specification: string;
+  sourceFile: string;
+  sourceSha256: string;
+  coverage: string;
+  entries: StationReferenceEntry[];
+  sourceProfile: string;
+  executionProfile: string;
+  unicode: string;
+  sourceFiles: ReferenceSource[];
+  index: ReferenceIndexItem[];
+  counts: Record<string, number>;
+};
