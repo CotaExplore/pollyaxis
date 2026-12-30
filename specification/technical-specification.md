@@ -2053,7 +2053,7 @@ Kowalski distinguishes a problem’s logical description from control of its sol
 
 Codd describes symmetric use of arguments in relational queries. Byrd demonstrates addition, subtraction and generation through one addition relation. Byrd and Friedman give relational list operations. Hemann and Friedman distinguish the satisfying states from the stream search used to obtain them [RS-03, §1.5; RS-04, §1.3; RS-05, §3.1; RS-06, §§2, 4.2–4.3].
 
-**Derived example.** Over real numbers, the equation $`a+b=c`$ can determine any one value from the other two. Over finite lists, $`\operatorname{append}(u,v,[\mathrm{red},\mathrm{blue}])`$ has the three decompositions
+**Derived example.** Over real numbers, the equation $`a+b=c`$ can determine any one value from the other two. Over finite lists, $`\mathrm{append}(u,v,[\mathrm{red},\mathrm{blue}])`$ has the three decompositions
 
 ```math
 ([], [\mathrm{red},\mathrm{blue}]),\quad
@@ -2077,10 +2077,10 @@ Ceri, Gottlob and Tanca define positive Datalog by its least model and distingui
 
 | Logical programme | Stable sets |
 |---|---|
-| $`p\leftarrow\operatorname{not}\ p`$ | None |
-| $`p\leftarrow\operatorname{not}\ q;\ q\leftarrow\operatorname{not}\ p`$ | $`\{p\}`$ and $`\{q\}`$ |
+| $`p\leftarrow\mathrm{not}\ p`$ | None |
+| $`p\leftarrow\mathrm{not}\ q;\ q\leftarrow\mathrm{not}\ p`$ | $`\{p\}`$ and $`\{q\}`$ |
 | The fact $`p`$ | $`\{p\}`$ |
-| $`p\leftarrow\operatorname{not}\ p`$, together with the fact $`p`$ | $`\{p\}`$ |
+| $`p\leftarrow\mathrm{not}\ p`$, together with the fact $`p`$ | $`\{p\}`$ |
 
 For fixed domains and ordinary conjunctive conditions, adding a condition intersects the existing solution set. The final row shows why that description cannot be transferred unchanged to arbitrary nonmonotonic rules.
 
@@ -2208,8 +2208,8 @@ Adlam offers a structuralist interpretation of relational observables and uses Y
 **Derived consequence.** In a specified locally small category $`\mathcal C`$, a natural isomorphism
 
 ```math
-\operatorname{Hom}_{\mathcal C}(-,A)\cong
-\operatorname{Hom}_{\mathcal C}(-,B)
+\mathrm{Hom}_{\mathcal C}(-,A)\cong
+\mathrm{Hom}_{\mathcal C}(-,B)
 ```
 
 induces inverse morphisms between $`A`$ and $`B`$, so $`A\cong B`$. This uses the complete representable functors, including their action on morphisms and naturality. It is an isomorphism result, not an inference of nominal identity from a list of neighbours.
